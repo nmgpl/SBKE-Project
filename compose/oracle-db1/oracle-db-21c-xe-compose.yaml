@@ -8,8 +8,8 @@ services:
       - 127.0.0.1:1544:${PDB2_PORT}
     environment:
       ORACLE_PASSWORD: ${ORACLE_PASSWORD}
-    # volumes:
-      # - ./db1-oradata:/opt/oracle/oradata
+    volumes:
+      - ./db1-oradata:/opt/oracle/oradata
 
-      # - ../../shared/config/:/opt/oracle/config:ro
-      # - ../../shared/scripts/startup/:/opt/oracle/scripts/startup:ro
+      - ../../shared/config/:/config:ro
+      - ../../shared/scripts/:/container-entrypoint-startdb.d/:ro

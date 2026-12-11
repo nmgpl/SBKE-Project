@@ -1,0 +1,9 @@
+ALTER SYSTEM SET local_listener = 
+'(DESCRIPTION=
+    (ADDRESS_LIST=
+        (ADDRESS=(PROTOCOL=TCP)(HOST=localhost)(PORT=1522))
+        (ADDRESS=(PROTOCOL=TCP)(HOST=localhost)(PORT=1544))
+    )
+)' SCOPE=BOTH;
+
+ALTER SYSTEM REGISTER;
