@@ -4,20 +4,20 @@
 
 ## Środowisko i konfiguracja podstawowa
 
-- [ ] **1. Maszyna wirtualna i system operacyjny**
+- [x] **1. Maszyna wirtualna i system operacyjny**
   - Utworzenie maszyny wirtualnej w **Oracle VirtualBox**.
   - Instalacja systemu operacyjnego (**Windows 10 / 11**).
 
-- [ ] **2. Baza danych**
+- [x] **2. Baza danych**
   - Instalacja systemu bazodanowego (**Oracle 18c XE / 21c XE**).
 
-- [ ] **3. Pliki parametrów**
+- [x] **3. Pliki parametrów**
   - Utworzenie dwóch plików parametrów:
     - **Plik 1:** Zaproponowanie zmiany **10 parametrów** systemu bazodanowego.
     - **Plik 2:** Zaproponowanie zmiany **10 parametrów** z *grupy NLS*.
   - Testowanie ustawień czytanych z pliku oraz wykonanie dokumentacji.
 
-- [ ] **4. Konfiguracja sieciowa (`listener.ora` oraz `tnsnames.ora`)**
+- [x] **4. Konfiguracja sieciowa (`listener.ora` oraz `tnsnames.ora`)**
   - Modyfikacja plików `listener.ora` oraz `tnsnames.ora`.
   - Dodanie trzech listenerów oraz odpowiadających im aliasów:
     - `Listener_1_[index_stud]` (Port: **1522**) $\rightarrow$ `Alias_1_[index_stud]`

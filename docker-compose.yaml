@@ -7,3 +7,8 @@ include:
     env_file:
       - ".env"
       - "shared/env/common.env"
+
+networks:
+  oracle_db_network:
+    name: oracle_db_network
+    driver: bridge

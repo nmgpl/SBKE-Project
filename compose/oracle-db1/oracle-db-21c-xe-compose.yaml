@@ -1,15 +1,22 @@
 services:
-  oracle-21c-xe-1:
+  oracle-db-21c-xe-1:
     image: gvenzl/oracle-xe:21-slim
     container_name: oracle-db-21c-xe-1
     ports:
       - 127.0.0.1:1521:${DEFAULT_PORT}
       - 127.0.0.1:1522:${PDB1_PORT}
       - 127.0.0.1:1544:${PDB2_PORT}
+    
     environment:
       ORACLE_PASSWORD: ${ORACLE_PASSWORD}
+
     volumes:
-      - ./db1-oradata:/opt/oracle/oradata
+      - ./db1-oradata/PDB_Bobis_1:/opt/oracle/oradata/XE/PDB_Bobis_1
+      - ./db1-oradata/PDB_Perkolup_2:/opt/oracle/oradata/XE/PDB_Perkolup_2
 
       - ../../shared/config/:/config:ro
-      - ../../shared/scripts/:/container-entrypoint-startdb.d/:ro
+      - ../../shared/scripts/init:/container-entrypoint-initdb.d/:ro
+      - ../../shared/scripts/start:/container-entrypoint-startdb.d/:ro
+
+    networks:
+      - oracle_db_network
