@@ -11,8 +11,8 @@ services:
       ORACLE_PASSWORD: ${ORACLE_PASSWORD}
 
     volumes:
-      - ./db1-oradata/PDB_Bobis_1:/opt/oracle/oradata/XE/PDB_Bobis_1
-      - ./db1-oradata/PDB_Perkolup_2:/opt/oracle/oradata/XE/PDB_Perkolup_2
+      # - ./db1-oradata/PDB_Bobis_1:/opt/oracle/oradata/XE/PDB_Bobis_1
+      # - ./db1-oradata/PDB_Perkolup_2:/opt/oracle/oradata/XE/PDB_Perkolup_2
 
       - ../../shared/config/:/config:ro
       - ../../shared/scripts/init:/container-entrypoint-initdb.d/:ro
