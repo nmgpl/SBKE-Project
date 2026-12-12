@@ -14,7 +14,6 @@ XE.__unified_pga_pool_size=0
 *._dmm_blas_library='libora_netlib.so'
 *.audit_file_dest='/opt/oracle/admin/XE/adump'
 *.audit_sys_operations=FALSE
-*.audit_trail='NONE'
 *.common_user_prefix=''
 *.compatible='21.0.0'
 *.control_files='/opt/oracle/oradata/XE/control01.ctl','/opt/oracle/oradata/XE/control02.ctl'
@@ -32,11 +31,7 @@ XE.__unified_pga_pool_size=0
         (ADDRESS=(PROTOCOL=TCP)(HOST=localhost)(PORT=1544))
     )
 )'
-*.nls_language='AMERICAN'
-*.nls_territory='AMERICA'
-*.open_cursors=300
 *.pga_aggregate_target=512m
-*.processes=320
 *.remote_login_passwordfile='EXCLUSIVE'
 *.service_names='XE','FREE'
 *.sga_target=1536m

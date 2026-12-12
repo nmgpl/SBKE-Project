@@ -1,0 +1,6 @@
+SHUTDOWN IMMEDIATE;
+STARTUP PFILE="/config/pfile/pfile.ora";
+CREATE SPFILE FROM PFILE='/config/pfile/pfile.ora';
+
+SHUTDOWN IMMEDIATE;
+STARTUP;

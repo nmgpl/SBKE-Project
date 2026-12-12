@@ -1,0 +1,10 @@
+*.open_cursors=400
+*.processes=350
+*.sessions=550
+*.db_file_multiblock_read_count=32
+*.optimizer_mode='ALL_ROWS'
+*.cursor_sharing='EXACT'
+*.db_block_checking='MEDIUM'
+*.statistics_level='TYPICAL'
+*.undo_retention=1800
+*.audit_trail='DB'

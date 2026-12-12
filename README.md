@@ -13,8 +13,8 @@
 
 - [x] **3. Pliki parametrów**
   - Utworzenie dwóch plików parametrów:
-    - **Plik 1:** Zaproponowanie zmiany **10 parametrów** systemu bazodanowego.
-    - **Plik 2:** Zaproponowanie zmiany **10 parametrów** z *grupy NLS*.
+    - [x] **Plik 1:** Zaproponowanie zmiany **10 parametrów** systemu bazodanowego.
+    - [x] **Plik 2:** Zaproponowanie zmiany **10 parametrów** z *grupy NLS*.
   - Testowanie ustawień czytanych z pliku oraz wykonanie dokumentacji.
 
 - [x] **4. Konfiguracja sieciowa (`listener.ora` oraz `tnsnames.ora`)**
@@ -30,10 +30,11 @@
 ## Kontenery (PDB), przestrzenie tabel i użytkownicy
 
 - [ ] **5. Tworzenie kontenerów (PDB)**
-  - Utworzenie trzech kontenerów z ustawieniem innego kraju (lokalizacji) w każdym z nich (**PL**, **EN**, **USA**):
+  - [x] Utworzenie trzech kontenerów:
     - `PDB_Nazwisko_1`
     - `PDB_Nazwisko_2`
     - `PDB_Nazwisko_3`
+  - [ ] Ustawienie innego kraju (lokalizacji) w każdym z nich (**PL**, **EN**, **USA**)
 
 - [ ] **6. Przestrzenie tabel (Tablespaces)**
   - Utworzenie i konfiguracja po jednej przestrzeni tabel o rozmiarze **500MB** w każdym kontenerze:
