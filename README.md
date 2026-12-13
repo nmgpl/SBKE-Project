@@ -29,14 +29,14 @@
 
 ## Kontenery (PDB), przestrzenie tabel i użytkownicy
 
-- [ ] **5. Tworzenie kontenerów (PDB)**
+- [x] **5. Tworzenie kontenerów (PDB)**
   - [x] Utworzenie trzech kontenerów:
     - `PDB_Nazwisko_1`
     - `PDB_Nazwisko_2`
     - `PDB_Nazwisko_3`
-  - [ ] Ustawienie innego kraju (lokalizacji) w każdym z nich (**PL**, **EN**, **USA**)
+  - [x] Ustawienie innego kraju (lokalizacji) w każdym z nich (**PL**, **EN**, **USA**)
 
-- [ ] **6. Przestrzenie tabel (Tablespaces)**
+- [x] **6. Przestrzenie tabel (Tablespaces)**
   - Utworzenie i konfiguracja po jednej przestrzeni tabel o rozmiarze **500MB** w każdym kontenerze:
     - `PT_1` (w `PDB_Nazwisko_1`)
     - `PT_2` (w `PDB_Nazwisko_2`)

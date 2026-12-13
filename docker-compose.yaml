@@ -3,10 +3,11 @@ include:
     env_file:
       - .env
       - shared/env/common.env
-  - path: "compose/oracle-db2/oracle-db-21c-xe-compose.yaml"
+      
+  - path: compose/oracle-db2/oracle-db-21c-xe-compose.yaml
     env_file:
-      - ".env"
-      - "shared/env/common.env"
+      - .env
+      - shared/env/common.env
 
 networks:
   oracle_db_network:
