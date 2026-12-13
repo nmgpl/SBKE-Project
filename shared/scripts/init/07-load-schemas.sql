@@ -1,0 +1,1 @@
+-- @/shared/schemas/order_entry/oe_main.sql password PT_1 TEMP system /shared/schemas/order_entry/ /tmp/ v21 localhost:1522/PDB_Bobis_1
