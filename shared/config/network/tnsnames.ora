@@ -3,7 +3,7 @@ Alias_1_179454 =
     (ADDRESS = (PROTOCOL = TCP)(HOST = localhost)(PORT = 1522))
     (CONNECT_DATA =
       (SERVER = DEDICATED)
-      (SERVICE_NAME = XE)
+      (SERVICE_NAME = PDB_Bobis_1)
     )
   )
 
@@ -12,7 +12,7 @@ Alias_2_179583 =
     (ADDRESS = (PROTOCOL = TCP)(HOST = localhost)(PORT = 1544))
     (CONNECT_DATA =
       (SERVER = DEDICATED)
-      (SERVICE_NAME = XE)
+      (SERVICE_NAME = PDB_Perkolup_2)
     )
   )
 
@@ -21,7 +21,7 @@ Alias_3_179454 =
     (ADDRESS = (PROTOCOL = TCP)(HOST = localhost)(PORT = 1588))
     (CONNECT_DATA =
       (SERVER = DEDICATED)
-      (SERVICE_NAME = XE)
+      (SERVICE_NAME = PDB_Bobis_3)
     )
   )
 

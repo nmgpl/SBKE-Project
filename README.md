@@ -57,13 +57,13 @@
 
 ## Połączenia, schematy i uprawnienia
 
-- [ ] **9. Przydział listenerów i aliasów do kontenerów**
+- [x] **9. Przydział listenerów i aliasów do kontenerów**
   - Przypisanie oddzielnych listenerów/aliasów dla każdego kontenera:
     - `Listener_1_[index_stud]` / `PDB_Nazwisko_1`
     - `Listener_2_[index_stud]` / `PDB_Nazwisko_2`
     - `Listener_3_[index_stud]` / `PDB_Nazwisko_3`
 
-- [ ] **10. Testowanie połączeń w SQL Developerze**
+- [x] **10. Testowanie połączeń w SQL Developerze**
   - Utworzenie i przetestowanie połączeń dla każdego użytkownika i kontenera z użyciem różnych Listenerów i Aliasów (wymagana dokumentacja):
     - `Listener_1_[index_stud]` / `PDB_Nazwisko_1` / `user_1_[index_stud]`
     - `Listener_2_[index_stud]` / `PDB_Nazwisko_2` / `user_2_[index_stud]`

@@ -6,6 +6,7 @@ services:
       - 127.0.0.1:1521:${DEFAULT_PORT}
       - 127.0.0.1:1522:${PDB1_PORT}
       - 127.0.0.1:1544:${PDB2_PORT}
+      - 127.0.0.1:1588:${PDB3_PORT}
     
     environment:
       ORACLE_PASSWORD: ${ORACLE_PASSWORD}
