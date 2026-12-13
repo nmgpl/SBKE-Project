@@ -1,0 +1,10 @@
+SHOW PARAMETER open_cursors;
+SHOW PARAMETER processes;
+SHOW PARAMETER sessions;
+SHOW PARAMETER db_file_multiblock_read_count;
+SHOW PARAMETER optimizer_mode;
+SHOW PARAMETER cursor_sharing;
+SHOW PARAMETER db_block_checking;
+SHOW PARAMETER statistics_level;
+SHOW PARAMETER undo_retention;
+SHOW PARAMETER audit_trail;

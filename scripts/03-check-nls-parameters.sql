@@ -1,0 +1,1 @@
+SELECT * FROM nls_instance_parameters ORDER BY parameter;
