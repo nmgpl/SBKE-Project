@@ -42,13 +42,13 @@
     - `PT_2` (w `PDB_Nazwisko_2`)
     - `PT_3` (w `PDB_Nazwisko_3`)
 
-- [ ] **7. Tworzenie użytkowników lokalnych**
+- [x] **7. Tworzenie użytkowników lokalnych**
   - Po jednym użytkowniku lokalnym przypisanym do odpowiedniego kontenera i przestrzeni tabel:
     - `PDB_Nazwisko_1` / `user_1_[index_stud]` $\rightarrow$ w `PT_1`
     - `PDB_Nazwisko_2` / `user_2_[index_stud]` $\rightarrow$ w `PT_2`
     - `PDB_Nazwisko_3` / `user_3_[index_stud]` $\rightarrow$ w `PT_3`
 
-- [ ] **8. Tworzenie użytkowników wspólnych (Common Users)**
+- [x] **8. Tworzenie użytkowników wspólnych (Common Users)**
   - Utworzenie dwóch użytkowników wspólnych:
     - `wspolny_1_[index_stud]`
     - `wspolny_2_[index_stud]`
